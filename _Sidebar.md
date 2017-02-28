@@ -4,6 +4,6 @@
 ### Functional
 
 ### Develop Theory
-* [Ci]
+* [Ci](https://github.com/hwshim0810/studyData/wiki/Ci)
 
 ### ETC
