@@ -1,5 +1,5 @@
 ### Design Pattern
-* [Op](https://github.com/hwshim0810/studyData/wiki/OpPattern)
+* [FactoryPattern](https://github.com/hwshim0810/studyData/wiki/FactoryPattern)
 
 ### Functional
 * [Technical-term](https://github.com/hwshim0810/studyData/wiki/Technical-term)
