@@ -8,7 +8,8 @@
 
 ##목차
 
-> * Design Pattern
+> * Home
+ * Design Pattern
  * Functional Programming
  * Develop Theory
 
