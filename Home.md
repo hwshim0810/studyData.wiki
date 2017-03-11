@@ -9,6 +9,6 @@
 ##목차
 
 > * Design Pattern
-
-> * Functional Programming
+ * Functional Programming
+ * Develop Theory
 
