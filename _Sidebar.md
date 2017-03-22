@@ -8,6 +8,7 @@
 * [Ci](https://github.com/hwshim0810/studyData/wiki/Ci)
 
 ### Javascript
+* [Variable](https://github.com/hwshim0810/studyData/wiki/Variable)
 
 ### Database
 
