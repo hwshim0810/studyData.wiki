@@ -6,10 +6,9 @@
 
 ***
 
-##목차
-
-> * Home
- * Design Pattern
- * Functional Programming
- * Develop Theory
+## 목차
+> 1. Home
+> 2. Design Pattern
+> 3. Functional Programming
+> 4. Develop Theory
 
