@@ -9,5 +9,5 @@
 ## Let, const (ES6)
 
 - let으로 선언된 변수는 전역범위가 아닌 블록범위로 인정
-블록 밖에서는 var와 같음
+> _블록 밖에서는 var와 같음_
 - const는 상수처럼 작동(Immutable)
