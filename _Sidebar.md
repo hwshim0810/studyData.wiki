@@ -9,6 +9,7 @@
 
 ### Javascript
 * [Variable](https://github.com/hwshim0810/studyData/wiki/Variable)
+* [MemoryManage](https://github.com/hwshim0810/studyData/wiki/JS-Memory-Manage)
 
 ### Database
 
