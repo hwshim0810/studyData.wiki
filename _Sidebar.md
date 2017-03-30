@@ -5,6 +5,7 @@
 * [Technical-term](https://github.com/hwshim0810/studyData/wiki/Technical-term)
 
 ### OOP
+* [Copy](https://github.com/hwshim0810/studyData/wiki/Deep-Shallow)
 
 ### Develop Theory
 * [Ci](https://github.com/hwshim0810/studyData/wiki/Ci)
