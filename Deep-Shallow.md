@@ -34,3 +34,22 @@
     B[2][0] = -100
     print(B) //[1,2,[-100,4]]
     print(A) //[1,2,[3,4]] A는 변화하지 않음
+
+#### In Java DeepCopy
+- 사용자 정의 Class에 Cloneable interface를 implement 한 후, Object clone() method를 override하면 된다.
+- Collection은 내부에 clone()이 구현되어있으므로 복사 후 객체를 반환하면 됨.
+- 속성에 사용자 정의 Class가 있을 경우, 그것도 clone구현하여 복사
+    ```
+    public class route implements Cloneable {
+        ArrayList<Integer> path;
+        double cost;
+        …
+        public route clone() throws CloneNotSupportedException {
+            route route = (route) super.clone(); // Cloneable을 통한 똑같은 객체 복사
+            route.path = (ArrayList<Integer>) path.clone();
+            route.cost = this.cost;
+
+            return route; // 속성까지 부여하고 반환
+        }
+	…
+    }
