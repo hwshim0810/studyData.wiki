@@ -4,6 +4,8 @@
 ### Functional
 * [Technical-term](https://github.com/hwshim0810/studyData/wiki/Technical-term)
 
+### OOP
+
 ### Develop Theory
 * [Ci](https://github.com/hwshim0810/studyData/wiki/Ci)
 
